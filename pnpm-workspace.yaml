@@ -5,6 +5,9 @@ packages:
 minimumReleaseAge: 10080 # 7일
 trustPolicy: no-downgrade
 
+allowBuilds:
+  'lefthook@2.3.1': true
+
 catalog:
   eslint: 10.16.0
 
