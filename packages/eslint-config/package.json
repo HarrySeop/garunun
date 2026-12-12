@@ -1,0 +1,27 @@
+{
+  "name": "@garunun/eslint-config",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./base": "./base.js",
+    "./frontend": "./frontend.js"
+  },
+  "dependencies": {
+    "@eslint/js": "10.0.1",
+    "@next/eslint-plugin-next": "16.5.0",
+    "eslint-config-next": "16.5.0",
+    "eslint-config-prettier": "10.1.9",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-simple-import-sort": "14.0.0",
+    "eslint-plugin-unused-imports": "4.4.1",
+    "typescript-eslint": "8.74.0"
+  },
+  "devDependencies": {
+    "@types/eslint-plugin-jsx-a11y": "6.10.1"
+  },
+  "peerDependencies": {
+    "eslint": "^10.0.0",
+    "typescript": "~6.0.3"
+  }
+}

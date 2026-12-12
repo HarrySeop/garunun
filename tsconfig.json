@@ -1,0 +1,11 @@
+{
+  "extends": "@garunun/typescript-config/base.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "skipLibCheck": true
+  },
+  "include": ["*.config.mjs", "packages/eslint-config/*.js"]
+}

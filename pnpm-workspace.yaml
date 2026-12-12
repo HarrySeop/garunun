@@ -4,3 +4,13 @@ packages:
 
 minimumReleaseAge: 10080 # 7일
 trustPolicy: no-downgrade
+
+catalog:
+  eslint: 10.16.0
+
+# ESLint 9까지만 선언한 패키지에 한해 워크스페이스의 ESLint를 사용한다.
+overrides:
+  'eslint-plugin-import@2.32.0>eslint:peer': 'catalog:'
+  'eslint-plugin-jsx-a11y@6.10.2>eslint:peer': 'catalog:'
+  'eslint-plugin-react@7.37.5>eslint:peer': 'catalog:'
+  '@types/eslint-plugin-jsx-a11y@6.10.1>eslint:prod': 'catalog:'
